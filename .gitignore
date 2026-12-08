@@ -2,3 +2,5 @@
 .vs/
 *.sln
 Web.config
+# Private documents live in the private "practice" repo
+docs/
